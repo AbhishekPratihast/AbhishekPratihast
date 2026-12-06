@@ -94,9 +94,9 @@ Each logo below is paired with its technology or tool name for quick scanning.
 
 <table>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Gemini-API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" height="28" alt="Google Gemini logo" /><br /><b>Gemini API</b></td>
-    <td align="center"><img src="https://img.shields.io/badge/ChatGPT-OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="OpenAI logo" /><br /><b>ChatGPT</b></td>
-    <td align="center"><img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" height="28" alt="Anthropic Claude logo" /><br /><b>Claude</b></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/gemini.svg" width="56" height="56" alt="Google Gemini logo" /><br /><b>Gemini API</b></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/chatgpt.svg" width="56" height="56" alt="ChatGPT logo" /><br /><b>ChatGPT</b></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/claude.svg" width="56" height="56" alt="Anthropic Claude logo" /><br /><b>Claude</b></td>
   </tr>
 </table>
 
