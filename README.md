@@ -71,7 +71,7 @@ Each logo below is paired with its technology or tool name for quick scanning.
 
 <table>
   <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=sql&theme=dark" width="56" height="56" alt="SQL logo" /><br /><b>SQL</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png&theme=dark" width="56" height="56" alt="SQL logo" /><br /><b>MySQL</b></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PostgreSQL logo" /><br /><b>PostgreSQL</b></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="56" height="56" alt="MongoDB logo" /><br /><b>MongoDB</b></td>
   </tr>
