@@ -33,29 +33,54 @@ I'm building my skills through hands-on projects and continuous learning, with i
 
 ## 🧰 Tech Stack & Skills
 
+Each logo below is paired with its technology name for quick scanning.
+
 ### Programming Languages
-<div>
-  <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="68" alt="Java, Python, and JavaScript icons" />
-</div>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="56" height="56" alt="Java logo" /><br /><b>Java</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="56" height="56" alt="Python logo" /><br /><b>Python</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript logo" /><br /><b>JavaScript</b></td>
+  </tr>
+</table>
 
 ### Frontend Development
-<div>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" height="68" alt="HTML, CSS, JavaScript, React, Bootstrap, and Tailwind CSS icons" />
-</div>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML5 logo" /><br /><b>HTML5</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS3 logo" /><br /><b>CSS3</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript logo" /><br /><b>JavaScript</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="56" height="56" alt="React logo" /><br /><b>React.js</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="56" height="56" alt="Bootstrap logo" /><br /><b>Bootstrap</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" height="56" alt="Tailwind CSS logo" /><br /><b>Tailwind CSS</b></td>
+  </tr>
+</table>
 
 ### Database
-<div>
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="68" alt="PostgreSQL icon" />
-  <img src="https://img.shields.io/badge/SQL-Querying-4169E1?style=for-the-badge&logo=databricks&logoColor=white" height="32" alt="SQL" />
-</div>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=sql&theme=dark" width="56" height="56" alt="SQL logo" /><br /><b>SQL</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PostgreSQL logo" /><br /><b>PostgreSQL</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="56" height="56" alt="MongoDB logo" /><br /><b>MongoDB</b></td>
+  </tr>
+</table>
 
 ### Tools & Platforms
-<div>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="68" alt="Git, GitHub, and Visual Studio Code icons" />
-</div>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" height="56" alt="Git logo" /><br /><b>Git</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" height="56" alt="GitHub logo" /><br /><b>GitHub</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="56" height="56" alt="Visual Studio Code logo" /><br /><b>VS Code</b></td>
+  </tr>
+</table>
 
 ### Core Computer Science
-`Data Structures & Algorithms` &nbsp; `Object-Oriented Programming` &nbsp; `Operating Systems` &nbsp; `Database Management Systems`
+
+`Data Structures & Algorithms` &nbsp; `Object-Oriented Programming (OOPS)` &nbsp; `Operating Systems` &nbsp; `Database Management Systems (DBMS)`
 
 ---
 
