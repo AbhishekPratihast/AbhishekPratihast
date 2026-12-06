@@ -71,7 +71,7 @@ Each logo below is paired with its technology or tool name for quick scanning.
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png&theme=dark" width="56" height="56" alt="SQL logo" /><br /><b>MySQL</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" width="56" height="56" alt="SQL logo" /><br /><b>MySQL</b></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PostgreSQL logo" /><br /><b>PostgreSQL</b></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="56" height="56" alt="MongoDB logo" /><br /><b>MongoDB</b></td>
   </tr>
@@ -95,8 +95,8 @@ Each logo below is paired with its technology or tool name for quick scanning.
 <table>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/gemini.svg" width="56" height="56" alt="Google Gemini logo" /><br /><b>Gemini API</b></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/chatgpt.svg" width="56" height="56" alt="ChatGPT logo" /><br /><b>ChatGPT</b></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/claude.svg" width="56" height="56" alt="Anthropic Claude logo" /><br /><b>Claude</b></td>
+    <td align="center"><img src="[https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/chatgpt.svg](https://cdn.simpleicons.org/openai)" width="56" height="56" alt="ChatGPT logo" /><br /><b>ChatGPT</b></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@main/svg/claude.svg](https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/claude_code.png" width="56" height="56" alt="Anthropic Claude logo" /><br /><b>Claude</b></td>
   </tr>
 </table>
 
