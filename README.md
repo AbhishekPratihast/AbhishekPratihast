@@ -1,181 +1,194 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:312E81,100:06B6D4&height=220&section=header&text=Abhishek%20Pratihast&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20thoughtful%20web%20experiences%20%E2%80%A2%20Learning%20by%20doing&descAlignY=60&descSize=16" width="100%" alt="Gradient animated header with Abhishek Pratihast's name" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:312E81,100:06B6D4&height=220&section=header&text=Abhishek%20Pratihast&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="A dark blue and cyan developer-themed banner" width="100%" />
+
+# Hi 👋, I'm Abhishek Pratihast
+
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Computer+Science+Undergraduate;Aspiring+Software+Developer;Java+Developer;Frontend+Developer;Problem+Solver">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Computer+Science+Undergraduate;Aspiring+Software+Developer;Java+Developer;Frontend+Developer;Problem+Solver" alt="Computer Science Undergraduate | Aspiring Software Developer | Java Developer | Frontend Developer | Problem Solver" />
+</a>
+
+**Curious by nature. Driven by code. Building useful experiences for the web.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbhishekPratihast)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-pratihast/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Abhishek_Pratihast/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratihast.abhishek03@gmail.com)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **Computer Science and Engineering undergraduate at Uttaranchal University**, graduating in 2026, with a strong foundation in **Java, Data Structures, and Object-Oriented Programming**. I enjoy solving problems and turning ideas into responsive, approachable web applications.
+
+I'm building my skills through hands-on projects and continuous learning, with interests spanning **software development, frontend development, and problem solving**. I care about creating applications that are practical, intuitive, and enjoyable to use—and I'm excited to keep growing as an aspiring software developer.
+
+- 🎓 B.Tech in Computer Science and Engineering — **2022–2026**
+- 🧩 **250+ DSA problems** solved across LeetCode and GeeksforGeeks
+- 🌱 Learning by building projects and exploring new technologies
+
+---
+
+## 🧰 Tech Stack & Skills
+
+### Programming Languages
+<div>
+  <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="68" alt="Java, Python, and JavaScript icons" />
+</div>
+
+### Frontend Development
+<div>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" height="68" alt="HTML, CSS, JavaScript, React, Bootstrap, and Tailwind CSS icons" />
+</div>
+
+### Database
+<div>
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="68" alt="PostgreSQL icon" />
+  <img src="https://img.shields.io/badge/SQL-Querying-4169E1?style=for-the-badge&logo=databricks&logoColor=white" height="32" alt="SQL" />
+</div>
+
+### Tools & Platforms
+<div>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="68" alt="Git, GitHub, and Visual Studio Code icons" />
+</div>
+
+### Core Computer Science
+`Data Structures & Algorithms` &nbsp; `Object-Oriented Programming` &nbsp; `Operating Systems` &nbsp; `Database Management Systems`
+
+---
+
+## 🚀 Featured Projects
+
+<!-- Replace each REPLACE_WITH_* URL below with the actual repository and live demo URL when available. -->
+
+### 🛒 Zappy — Grocery Delivery WebApp
+A responsive grocery shopping experience with product discovery and cart management.
+
+- Dynamic product search and detailed product information with ratings
+- Product creation and browser Local Storage persistence
+- Shopping cart with live quantity and total calculations
+- **Built with:** `HTML` · `CSS` · `Tailwind CSS` · `JavaScript` · `React.js`
+
+[![Repository](https://img.shields.io/badge/Repository-Add%20link-181717?style=flat-square&logo=github)](https://github.com/AbhishekPratihast/REPLACE_WITH_ZAPPY_REPO)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Add%20link-06B6D4?style=flat-square&logo=googlechrome&logoColor=white)](REPLACE_WITH_ZAPPY_DEMO)
+
+### ✅ Task Management WebApp
+A responsive productivity app bringing planning, focus, and progress tracking together.
+
+- To-do list, focus timer, and reward system
+- Background noise, analytics dashboard, and dynamic theme switching
+- **Built with:** `HTML` · `CSS` · `JavaScript` · `React.js`
+
+[![Repository](https://img.shields.io/badge/Repository-Add%20link-181717?style=flat-square&logo=github)](https://github.com/AbhishekPratihast/REPLACE_WITH_TASK_APP_REPO)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Add%20link-06B6D4?style=flat-square&logo=googlechrome&logoColor=white)](REPLACE_WITH_TASK_APP_DEMO)
+
+### 🌦️ Weather Website
+A user-friendly weather application that displays current conditions using an external API.
+
+- Responsive interface with real-time weather information
+- API integration offering practical experience with client-server communication
+- **Built with:** `HTML` · `CSS` · `JavaScript` · `React.js` · `API Integration`
+
+[![Repository](https://img.shields.io/badge/Repository-Add%20link-181717?style=flat-square&logo=github)](https://github.com/AbhishekPratihast/REPLACE_WITH_WEATHER_REPO)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Add%20link-06B6D4?style=flat-square&logo=googlechrome&logoColor=white)](REPLACE_WITH_WEATHER_DEMO)
+
+---
+
+## 📊 GitHub Dashboard
+
+<div align="center">
 
 <a href="https://github.com/AbhishekPratihast">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=B.Tech+Computer+Science+student;Web+development+%7C+Problem+solving;250%2B+DSA+problems+solved;Curious+mind.+Consistent+builder." alt="Typing animation introducing Abhishek" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=AbhishekPratihast&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=E5E7EB" alt="Abhishek's GitHub profile statistics" />
+</a>
+<a href="https://github.com/AbhishekPratihast">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhishekPratihast&layout=compact&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=E5E7EB" alt="Abhishek's most-used programming languages on GitHub" />
 </a>
 
 <br />
 
 <a href="https://github.com/AbhishekPratihast">
-  <img src="https://img.shields.io/badge/GitHub-AbhishekPratihast-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
-<a href="https://www.linkedin.com/in/abhishek-pratihast/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-</a>
-<a href="https://leetcode.com/u/Abhishek_Pratihast/">
-  <img src="https://img.shields.io/badge/LeetCode-250%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" />
+  <img src="https://streak-stats.demolab.com?user=AbhishekPratihast&hide_border=true&background=0B1020&ring=67E8F9&fire=F97316&currStreakLabel=67E8F9&sideLabels=E5E7EB&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Abhishek's GitHub contribution streak" />
 </a>
 
 <br /><br />
 
-<a href="#about-me">About</a> &nbsp;·&nbsp;
-<a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
-<a href="#featured-project">Project</a> &nbsp;·&nbsp;
-<a href="#github-dashboard">GitHub</a> &nbsp;·&nbsp;
-<a href="#connect">Connect</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekPratihast&bg_color=0B1020&color=E5E7EB&line=67E8F9&point=A78BFA&area=true&hide_border=true" width="95%" alt="Abhishek's GitHub contribution activity graph" />
 
 </div>
 
 ---
 
-## About Me
+## 🧠 Coding Profiles
 
-Hey, I’m **Abhishek Pratihast** — a Computer Science & Engineering student who enjoys turning ideas into clean, responsive web experiences.
+### 250+ DSA Problems Solved
+I practice Data Structures, Algorithms, and problem solving across **LeetCode and GeeksforGeeks**.
 
-I’m interested in **web development, problem solving, and thoughtful UI/UX**. I like learning by building, exploring new tools, and getting a little better with every project and problem I solve.
-
-- 🎓 Pursuing a **B.Tech in Computer Science & Engineering**
-- 💻 Building responsive web experiences with **HTML, CSS, and JavaScript**
-- 🧩 Solved **250+ DSA problems** on LeetCode
-- ♟️ Outside of code: chess, books, and exploring the web
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Visit%20my%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Abhishek_Pratihast/)
 
 ---
 
-## Tech Stack
+## 🎓 Education
+
+| Qualification | Institution | Year | Result |
+|:--|:--|:--:|:--:|
+| **B.Tech, Computer Science and Engineering** | Uttaranchal University, Dehradun | 2022–2026 | CGPA: **8.6** |
+| **Class 12 (CBSE)** | Mahatma Hansraj Modern School | 2022 | **72.6%** |
+| **Class 10 (CBSE)** | Mahatma Hansraj Modern School | 2020 | **79%** |
+
+---
+
+## 📜 Certifications
+
+<!-- Replace CERTIFICATE_URL_PLACEHOLDER with the certificate URL when available. -->
+
+- **Java Programming** — Udemy · May 2026 · [Add certificate link](CERTIFICATE_URL_PLACEHOLDER)
+- **PostgreSQL Certificate** — Udemy · April 2026 · [Add certificate link](CERTIFICATE_URL_PLACEHOLDER)
+- **DSA Training** — HitBullsEye · July 2025 · [Add certificate link](CERTIFICATE_URL_PLACEHOLDER)
+- **Master: Git and GitHub** — May 2026 · [Add certificate link](CERTIFICATE_URL_PLACEHOLDER)
+- **Artificial Intelligence Basics** — ICT Academy – Infosys · September 2025 · [Add certificate link](CERTIFICATE_URL_PLACEHOLDER)
+
+---
+
+## ✨ Highlights
+
+- 🧩 Solved **250+ DSA problems** across LeetCode and GeeksforGeeks
+- ☕ Building a strong foundation in **Java** and problem solving
+- 🌐 Built practical web development projects with a focus on responsive, user-friendly experiences
+
+---
+
+## 🔭 Currently Exploring
+
+- Improving my Data Structures and Algorithms problem-solving skills
+- Strengthening my Java programming fundamentals
+- Exploring modern frontend development
+- Building stronger full-stack development skills
+- Developing practical, real-world projects
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
-### Languages & Foundations
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark" height="72" alt="Java, Python, JavaScript, HTML, and CSS icons" />
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark" height="72" alt="React, Tailwind CSS, and Bootstrap icons" />
-
-### Data & Developer Tools
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github&theme=dark" height="72" alt="SQL, PostgreSQL, Git, and GitHub icons" />
-
-</div>
-
-<p align="center">
-  <sub>My profile README lists Java, JavaScript, SQL, HTML, CSS, Git, C++, PHP, and Jython among my skills. The icon wall above reflects the requested technology stack.</sub>
-</p>
-
----
-
-## Featured Project
-
-<a id="featured-project"></a>
-
-### 🌐 Personal Portfolio Website
-A responsive personal portfolio built to bring together a project showcase, skills, and a contact form in a clean, user-friendly experience.
-
-**Built with:** `HTML` · `CSS` · `JavaScript`  
-**Highlights:** Responsive layout · Project showcase · Skills section · Contact form
-
-[![View project](https://img.shields.io/badge/Project%20link-Add%20URL-7C3AED?style=for-the-badge&logo=github&logoColor=white)](PROJECT_URL_PLACEHOLDER)
-[![Live demo](https://img.shields.io/badge/Live%20demo-Add%20URL-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](DEMO_URL_PLACEHOLDER)
-
-> Replace the project and demo links with the correct URLs when available.
-
----
-
-## GitHub Dashboard
-
-<a id="github-dashboard"></a>
-
-<div align="center">
-
-<a href="https://github.com/AbhishekPratihast">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=AbhishekPratihast&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=E5E7EB&rank_icon=github" alt="GitHub profile statistics" />
-</a>
-<a href="https://github.com/AbhishekPratihast">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhishekPratihast&layout=compact&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=E5E7EB" alt="Most used languages on GitHub" />
-</a>
-
-<br />
-
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=AbhishekPratihast&hide_border=true&background=0B1020&ring=67E8F9&fire=F97316&currStreakLabel=67E8F9&sideLabels=E5E7EB&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
-</a>
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekPratihast&bg_color=0B1020&color=E5E7EB&line=67E8F9&point=A78BFA&area=true&hide_border=true" width="95%" alt="GitHub contribution activity graph" />
+[![GitHub](https://img.shields.io/badge/GitHub-AbhishekPratihast-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbhishekPratihast)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-pratihast/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Abhishek_Pratihast/)
+[![Email](https://img.shields.io/badge/Email-pratihast.abhishek03%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratihast.abhishek03@gmail.com)
 
 </div>
 
 ---
 
-## LeetCode
-
 <div align="center">
 
-### 🧠 250+ DSA Problems Solved
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0B1020&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated blue and cyan footer wave" />
 
-Practicing data structures and algorithms one problem at a time.
+### Thanks for visiting my profile! 👋
 
-<a href="https://leetcode.com/u/Abhishek_Pratihast/">
-  <img src="https://img.shields.io/badge/Visit%20my%20LeetCode%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Visit Abhishek's LeetCode profile" />
-</a>
-
-</div>
-
----
-
-## Education
-
-🎓 **B.Tech — Computer Science & Engineering**  
-*Institution and graduation details not listed.*
-
----
-
-## Certifications
-
-📜 Certification details and links haven’t been added yet.
-
-- **Certification:** Add title · [Certificate link](CERTIFICATE_URL_PLACEHOLDER)
-
----
-
-## Achievements
-
-- 🧩 **250+ DSA problems solved** on LeetCode
-- 🌐 Built a **mobile-responsive personal portfolio** with HTML, CSS, and JavaScript
-
----
-
-## Currently Learning
-
-- 🌱 Exploring **web development** and modern, user-friendly interfaces
-- 🧠 Continuing to strengthen **problem-solving** and DSA fundamentals
-
----
-
-## Connect With Me
-
-<a id="connect"></a>
-
-<div align="center">
-
-<a href="https://github.com/AbhishekPratihast">
-  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/abhishek-pratihast/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://leetcode.com/u/Abhishek_Pratihast/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-</a>
-<a href="mailto:YOUR_EMAIL_PLACEHOLDER">
-  <img src="https://img.shields.io/badge/Email-Contact%20me-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0B1020&height=110&section=footer" width="100%" alt="" />
-
-<sub>“Let's build, break, and innovate together in the world of code.”</sub>
+*“Great things are done by a series of small things brought together.” — Vincent van Gogh*
 
 </div>
