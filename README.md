@@ -33,7 +33,7 @@ I'm building my skills through hands-on projects and continuous learning, with i
 
 ## 🧰 Tech Stack & Skills
 
-Each logo below is paired with its technology name for quick scanning.
+Each logo below is paired with its technology or tool name for quick scanning.
 
 ### Programming Languages
 
@@ -58,7 +58,16 @@ Each logo below is paired with its technology name for quick scanning.
   </tr>
 </table>
 
-### Database
+### Backend Development
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="56" height="56" alt="Node.js logo" /><br /><b>Node.js</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="56" height="56" alt="Express.js logo" /><br /><b>Express.js</b></td>
+  </tr>
+</table>
+
+### Databases
 
 <table>
   <tr>
@@ -68,13 +77,26 @@ Each logo below is paired with its technology name for quick scanning.
   </tr>
 </table>
 
-### Tools & Platforms
+### Tools, API Testing & Deployment
 
 <table>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" height="56" alt="Git logo" /><br /><b>Git</b></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" height="56" alt="GitHub logo" /><br /><b>GitHub</b></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="56" height="56" alt="Visual Studio Code logo" /><br /><b>VS Code</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="56" height="56" alt="Postman logo" /><br /><b>Postman</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="56" height="56" alt="Vercel logo" /><br /><b>Vercel</b></td>
+    <td align="center"><img src="https://img.shields.io/badge/Render-Deployment-46E3B7?style=for-the-badge&logo=render&logoColor=111827" height="28" alt="Render logo" /><br /><b>Render</b></td>
+  </tr>
+</table>
+
+### AI Tools & APIs
+
+<table>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/Gemini-API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" height="28" alt="Google Gemini logo" /><br /><b>Gemini API</b></td>
+    <td align="center"><img src="https://img.shields.io/badge/ChatGPT-OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="OpenAI logo" /><br /><b>ChatGPT</b></td>
+    <td align="center"><img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" height="28" alt="Anthropic Claude logo" /><br /><b>Claude</b></td>
   </tr>
 </table>
 
